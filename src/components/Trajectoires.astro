@@ -18,7 +18,7 @@ const routes = ordre.map((s) => joueurs.find((j) => j.slug === s)!).map((j) => (
     return `M${f(x1)} ${f(y1)}Q${f((x1 + x2) / 2 + dy * k)} ${f((y1 + y2) / 2 - dx * k)} ${f(x2)} ${f(y2)}`;
   }),
 }));
-const gauche = new Set(['Londres', 'Lyon', 'Béja', 'Guinée']);
+const gauche = new Set(['Londres', 'Lyon', 'Béja', 'Guinée', 'Mauritanie']);
 const decal: Record<string, number> = { Marseille: 14, Lyon: 0, Sousse: 12, Béja: -2, Burundi: 14, Rwanda: -4 };
 ---
 <div class="trajets" data-trajets>
